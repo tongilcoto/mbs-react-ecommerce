@@ -1,0 +1,12 @@
+@import "tailwindcss";
+
+/* Visible focus ring only for keyboard navigation (focus-visible),
+   never for mouse clicks. */
+:focus {
+  outline: none;
+}
+
+:focus-visible {
+  outline: 2px solid #2563eb;
+  outline-offset: 2px;
+}
