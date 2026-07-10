@@ -1,0 +1,7 @@
+cd simple-product-shop || exit 1
+
+echo "🔍 Running pre-commit checks..."
+
+pnpm quality || exit 1
+
+echo "✅ Pre-commit checks passed!"
