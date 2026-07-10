@@ -1,0 +1,7 @@
+cd simple-product-shop || exit 1
+
+echo "🚀 Running pre-push checks..."
+
+pnpm verify || exit 1
+
+echo "✅ Pre-push checks passed!"
